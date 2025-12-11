@@ -1,6 +1,6 @@
 import threading   # Import threading module to create and manage threads
 import time        # Import time module to use sleep() for simulating work
-
+#
 # Create a semaphore with 1 permit (like 1 doctor / 1 resource)
 # Only 1 patient can enter the examination room at a time
 receptionect = threading.Semaphore(1)
